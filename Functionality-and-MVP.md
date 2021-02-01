@@ -15,14 +15,15 @@
 ## 4. Cart
  - Users can add or remove their products to the cart before their purchase
  - Users can review the total price of all their items
-## 5. Payment
- - Users can make a mock purchase
- - Users can make a mock return
- - Users can make a mock bitcoin purchase  
+## 5. Comments and Reviews
+ - Users can leave a comment on a product.
+ - Users can leave stars on a product.
+ -  
 ## 6. Bonus
 - Add picture
 - Reviews
 - Comments
+-Payments
 
 
 
