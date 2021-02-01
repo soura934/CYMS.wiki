@@ -1,5 +1,3 @@
-# Group Members
+# Group Members Work Breakdown
 
-
-
-# Work Breakdown
+Yehuda Rosenberg, Soobin Lim, Christopher Thorne, Mansour Dione
